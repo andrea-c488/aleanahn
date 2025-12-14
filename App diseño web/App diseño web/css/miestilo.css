@@ -1,0 +1,119 @@
+.demo-card-header-pic .card-header {
+  height: 60vw;
+  background-size: cover;
+  background-position: center;
+  color: #f7ddb0;
+}
+
+.demo-card-header-pic .card-content-padding .date {
+  color: #8e8e93;
+}
+
+.coffee-bg {
+  background-color: #f7ddb0;
+}
+
+
+.custom-navbar {
+  background-color: #5a3825;
+  color: #fff;
+}
+
+.custom-navbar .title {
+  font-weight: 600;
+}
+
+.brand {
+  background: #cfa46a;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  color: #000;
+}
+
+
+.coffee-list ul {
+  padding: 10px;
+}
+
+.coffee-card {
+  background: #FFEABE;
+  border-radius: 16px;
+  margin-bottom: 14px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, .12);
+}
+
+.coffee-card img {
+  width: 200px;
+  height: 200px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+
+
+.titulo12 {
+  font-size: 25px;
+  font-weight: bolder;
+  color: #452216;
+
+}
+
+
+.item-subtitle {
+  font-size: 30px;
+  color: #777;
+  margin-bottom: 100px;
+}
+
+
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.add-boton {
+  background: #5a3825;
+  color: #fff;
+  font-size: 20px;
+
+}
+
+.icono1 {
+  color: #452216;
+}
+
+
+
+
+.title-with-icon .material-icons {
+  font-size: 20px;
+  color: #f4c27a;
+}
+
+
+.titulodemenu {
+  align-items: center;
+  font-weight: bolder;
+  color: #B45F0E;
+  font-size: 50px;
+  background-color: #f7ddb0;
+
+}
+
+.iconos3 {
+  font-size: 40px;
+  color: #B45F0E;
+}
+
+.titulo111{
+  font-size: 20px;
+  color:#452216;
+  font-weight: bold;
+}

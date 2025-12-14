@@ -1,0 +1,78 @@
+.demo-card-header-pic .card-header {
+  height: 40vw;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+.demo-card-header-pic .card-content-padding .date{
+  color: #8e8e93;
+}
+
+:root {
+   --f7-card-footer-border-color: #f8edd7;
+   --f7-list-item-border-color: #452216;
+}
+
+.champagne {
+  color: #fbdfa2;
+}
+
+.fondo-cafe {
+  background-color: #452216;
+}
+
+#toolbar {
+  color: #fbdfa2;
+  background-color: #452216;
+}
+
+#toolbar a {
+  color: #fbdfa2;
+  text-decoration: none;
+}
+
+#navbar {
+  background-color: #452216;
+}
+
+.fondo-champagne {
+  background-color: #fbdfa2;
+}
+
+.titulo {
+  color: #b45f0e;
+}
+
+.texto-centrado{
+  text-align: center;
+}
+
+.cafe {
+  color: #452216;
+}
+
+.fondo-blanco {
+  background: #f8edd7;
+}
+
+.bordes-redondos {
+  border-radius: 20px;
+}
+
+.bordes-redondos2{
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.bordes-redondos3{
+  border-radius: 10px;
+}
+
+.texto-blanco {
+  color: #f8edd7;
+}
+
+.padding {
+  padding-top: 15px;
+  padding-bottom: 15px;
+}
